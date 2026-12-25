@@ -7,13 +7,13 @@ Two n8n workflows that produce a Bengali explainer video and publish it to YouTu
 1. **Part 1 (`M10_P1_Production.json`):** takes a topic, writes a 65-word Bengali script in 3 sections, generates 5 images, turns each into a 6-second Kling clip, creates Bengali narration with ElevenLabs, then sends the job to Part 2.
 2. **Part 2 (`M10_P2_Merged.json`):** backs up the clips to Google Drive, joins them with Upload-Post FFmpeg, adjusts the length to 27–30 seconds so narration and video match, saves the adjusted MP4 to Drive, uploads it to YouTube as **Private**, and emails a reviewer. Only an explicit Approve makes it **Public**. Disapprove or no reply leaves it Private.
 
-`M10_P2_UploadPost_Workflow.json` is the Part 2 version with the timing-fix steps.
+`M10_P2_Merged.json` is the production Part 2 workflow. `M10_P2_UploadPost_Workflow.json` is the earlier Part 2 version, kept for the timing-fix tests.
 
 ## What was tested
 
 - **Decline path:** Part 2 completed and the video stayed Private.
 - **Timing fix:** the final narration ends correctly, checked by listening to the verified video.
-- **Approve → Public:** run on 19 Dec 2026 using a no-Kling test copy of Part 2. The video became Public after approval.
+- **Approve → Public:** run on 19 Dec 2026 using a no-Kling test copy of Part 2. The video became Public after approval. This test copy is not included in the repo. The approve path in `M10_P2_Merged.json` has not been run as the file itself.
 
 ## What was not tested
 
