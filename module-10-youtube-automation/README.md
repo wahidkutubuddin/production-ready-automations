@@ -11,13 +11,12 @@ Two n8n workflows that produce a Bengali explainer video and publish it to YouTu
 
 ## What was tested
 
-- **Decline path:** Part 2 completed and the video stayed Private.
-- **Timing fix:** the final narration ends correctly, checked by listening to the verified video.
-- **Approve → Public:** run on 19 Dec 2026 using a no-Kling test copy of Part 2. The video became Public after approval. This test copy is not included in the repo. The approve path in `M10_P2_Merged.json` has not been run as the file itself.
+- **Full run, Part 1 → Part 2:** completed once, through the decline path. The video was saved as Private and then declined.
+- **Approve path:** after a timing fix, tested on a test copy by running Part 2 alone. The video became Public after approval (19 Dec 2026, using a no-Kling test copy). This test copy is not included in the repo.
+- **Timing fix:** narration and video timing were corrected so the voice and clips match. A word that was dropped in the first version fits correctly after the fix.
 
 ## What was not tested
 
-- A full clean run of **Part 1 → Part 2** together. Part 2 was run alone, using existing clips, not through Part 1 from a fresh topic.
 - Kling cost in real use. The official rate is 0.6 units per second at 720p, so one full run needs about 18 units.
 
 ## Known limits

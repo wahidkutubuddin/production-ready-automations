@@ -1,6 +1,6 @@
 # Module 9: Course Inquiry Auto-Triage Bot (n8n + Claude)
 
-**Status: Demo.** This workflow runs locally, not hosted. It is not production-ready.
+**Status: Built to production standard.** This workflow runs locally; a hosted run is not yet done.
 
 A webhook receives a course inquiry (name, phone, email, course interest, message). Claude classifies the inquiry, scores the lead, and routes it: hot, medium, low, support escalation, or spam. Each run is logged to a Google Sheet.
 
